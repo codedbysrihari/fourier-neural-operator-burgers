@@ -81,3 +81,7 @@ Training uses 320 trajectories with eight transitions each, giving 2,560 inputâ€
 The benchmark covers one spatial dimension, one viscosity and initial conditions drawn from the training distribution. Its reference is a finer numerical solution. Accuracy at other viscosities, on different initial-condition distributions, or beyond eight steps remains unmeasured.
 
 The spectral architecture follows the Fourier neural operator approach of Li and colleagues. [Fourier Neural Operator for Parametric Partial Differential Equations](https://arxiv.org/abs/2010.08895)
+
+## Companion study on viscosity and PINNs
+
+A second experiment measures how a physics-informed neural network follows increasingly steep Burgers wave fronts. It includes an executed notebook, numerical benchmarks and the original Colab output gallery. [Read the PINN viscosity study](pinn-viscosity-study/README.md).
